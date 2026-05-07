@@ -1,0 +1,151 @@
+﻿@*
+    ----------------------------------------------------------------------------------
+    Project     : ASP.NET MVC Migration - Feane Template
+    Developer   : PoetralesanA
+    YouTube     : Developer Ngantuk (https://www.youtube.com/@developerngantuk)
+    Description : Professionally modified and adapted for the ASP.NET Framework.
+    ----------------------------------------------------------------------------------
+*@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="author" content="PoetralesanA" />
+    <link rel="shortcut icon" href="@Url.Content("~/Content/images/favicon.png")" type="">
+
+    <title>@ViewBag.Title - Feane</title>
+
+    <link rel="stylesheet" type="text/css" href="@Url.Content("~/Content/css/bootstrap.css")" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" />
+    <link href="@Url.Content("~/Content/css/font-awesome.min.css")" rel="stylesheet" />
+    <link href="@Url.Content("~/Content/css/style.css")" rel="stylesheet" />
+    <link href="@Url.Content("~/Content/css/responsive.css")" rel="stylesheet" />
+
+    <style>
+        .sub_page .hero_area {
+            background-color: #222831;
+            min-height: auto;
+            padding-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body class="@(ViewContext.RouteData.Values["action"].ToString() != "Index" ? "sub_page" : "")">
+
+    <div class="hero_area">
+        @if (ViewContext.RouteData.Values["action"].ToString() == "Index")
+        {
+            <div class="bg-box">
+                <img src="@Url.Content("~/Content/images/hero-bg.jpg")" alt="">
+            </div>
+        }
+
+        <header class="header_section">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg custom_nav-container ">
+                    <a class="navbar-brand" href="@Url.Action("Index", "Home")">
+                        <span>Feane</span>
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent">
+                        <span> </span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item @(ViewContext.RouteData.Values["action"].ToString() == "Index" ? "active" : "")">
+                                <a class="nav-link" href="@Url.Action("Index", "Home")">Home</a>
+                            </li>
+                            <li class="nav-item @(ViewContext.RouteData.Values["action"].ToString() == "Menu" ? "active" : "")">
+                                <a class="nav-link" href="@Url.Action("Menu", "Home")">Menu</a>
+                            </li>
+                            <li class="nav-item @(ViewContext.RouteData.Values["action"].ToString() == "About" ? "active" : "")">
+                                <a class="nav-link" href="@Url.Action("About", "Home")">About</a>
+                            </li>
+                            <li class="nav-item @(ViewContext.RouteData.Values["action"].ToString() == "Book" ? "active" : "")">
+                                <a class="nav-link" href="@Url.Action("Book", "Home")">Book Table</a>
+                            </li>
+                        </ul>
+                        <div class="user_option">
+                            <a href="" class="user_link"><i class="fa fa-user" aria-hidden="true"></i></a>
+                            <a class="cart_link" href="#">
+                                <svg version="1.1" viewBox="0 0 456.029 456.029" style="width:20px; fill:white;">
+                                    <path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248c29.184,0,53.248-23.552,53.248-53.248C398.336,362.926,374.784,338.862,345.6,338.862z" />
+                                    <path d="M439.296,84.91c-1.024,0-2.56-0.512-4.096-0.512H112.64l-5.12-34.304C104.448,27.566,84.992,10.67,61.952,10.67H20.48C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472c2.56,0,4.608,2.048,5.12,4.608l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4C457.728,97.71,450.56,86.958,439.296,84.91z" />
+                                    <path d="M215.04,389.55c-1.024-28.16-24.576-50.688-52.736-50.688c-29.696,1.536-52.224,26.112-51.2,55.296c1.024,28.16,24.064,50.688,52.224,50.688h1.024C193.536,443.31,216.576,418.734,215.04,389.55z" />
+                                </svg>
+                            </a>
+                            <form class="form-inline">
+                                <button class="btn my-2 my-sm-0 nav_search-btn" type="submit">
+                                    <i class="fa fa-search" aria-hidden="true"></i>
+                                </button>
+                            </form>
+                            <a href="" class="order_online">Order Online</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        @RenderSection("Slider", required: false)
+    </div>
+
+    @RenderBody()
+
+    <footer class="footer_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-col">
+                    <div class="footer_contact">
+                        <h4>Contact Us</h4>
+                        <div class="contact_link_box">
+                            <a href=""><i class="fa fa-map-marker" aria-hidden="true"></i> <span>Location</span></a>
+                            <a href=""><i class="fa fa-phone" aria-hidden="true"></i> <span>Call +01 1234567890</span></a>
+                            <a href=""><i class="fa fa-envelope" aria-hidden="true"></i> <span>demo@gmail.com</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 footer-col">
+                    <div class="footer_detail">
+                        <a href="" class="footer-logo">Feane</a>
+                        <p>Necessary, making this the first true generator on the Internet.</p>
+                        <div class="footer_social">
+                            <a href=""><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                            <a href=""><i class="fa fa-twitter" aria-hidden="true"></i></a>
+                            <a href=""><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                            <a href=""><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 footer-col">
+                    <h4>Opening Hours</h4>
+                    <p>Everyday 10.00 Am - 10.00 Pm</p>
+                </div>
+            </div>
+            <div class="footer-info">
+                <p>
+                    &copy; @DateTime.Now.Year All Rights Reserved.
+                    Professionally adapted to ASP.NET MVC by <strong>PoetralesanA</strong>.
+                    <br />
+                    Watch technical content on YouTube:
+                    <a href="@Html.Raw("https://www.youtube.com/@developerngantuk")" target="_blank">Developer Ngantuk</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="@Url.Content("~/Content/js/jquery-3.4.1.min.js")"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="@Url.Content("~/Content/js/bootstrap.js")"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+    <script src="@Url.Content("~/Content/js/custom.js")"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
