@@ -50,7 +50,7 @@
 | **Frontend**| HTML5, CSS3, JavaScript            |
 | **UI**      | Bootstrap 4                        |
 | **Library** | jQuery, Owl Carousel, Isotope      |
-| **IDE**     | Visual Studio 2019 / 2022          |
+| **IDE**     | Visual Studio 2015 - 2026          |
 
 ---
 
