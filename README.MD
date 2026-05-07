@@ -8,90 +8,151 @@
 </p>
 
 <p align="center">
-  <strong>Feane</strong> adalah template website restoran yang modern, elegan, dan responsif. Template ini merupakan hasil konversi dari desain HTML statis menjadi aplikasi web full-stack menggunakan <strong>ASP.NET MVC</strong>.
+  <strong>Feane</strong> adalah template website restoran modern, elegan, dan responsif berbasis <strong>ASP.NET MVC</strong>.
 </p>
 
 <p align="center">
-  Cocok untuk portofolio, proyek akhir, atau sebagai starter kit untuk website restoran/cafe Anda.
-</p>
-
----
-
-## 📸 Preview Tampilan
-
-<p align="center">
-  <img src="https://themewagon.com/wp-content/uploads/2021/10/feane.webp" alt="Feane Restaurant Preview" width="85%" style="border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+  Template ini merupakan hasil konversi dari desain HTML statis menjadi aplikasi web dengan arsitektur MVC yang rapi dan mudah dikembangkan.
 </p>
 
 <p align="center">
-  <em>Desain modern dengan hero section yang memukau dan navigasi yang smooth</em>
+  Cocok digunakan untuk:
+</p>
+
+<p align="center">
+  🍽️ Website Restoran <br>
+  ☕ Website Cafe <br>
+  🎓 Tugas Akhir / Portofolio <br>
+  🚀 Starter Project ASP.NET MVC
 </p>
 
 ---
 
-## ✨ Fitur Unggulan
+# 📸 Preview Tampilan
 
-- ✅ **Hero Section** dengan slider promosi yang eye-catching
-- ✅ **Menu Interaktif** dengan filter kategori (Burger, Pizza, Pasta, Fries, dll)
-- ✅ **Booking Table** form yang siap diintegrasikan dengan database
-- ✅ **Fully Responsive** — tampil sempurna di HP, Tablet, dan Desktop
-- ✅ **Struktur MVC** yang clean (Models, Views, Controllers)
-- ✅ **Partial Views** untuk Header & Footer (mudah di-maintain)
-- ✅ **Owl Carousel** & **Isotope** untuk galeri dan filter menu
-- ✅ Menggunakan Bootstrap 4 + Custom CSS
+<p align="center">
+  <img 
+    src="https://themewagon.com/wp-content/uploads/2021/10/feane.webp" 
+    alt="Feane Restaurant Preview" 
+    width="85%"
+  >
+</p>
 
----
-
-## 🛠️ Teknologi yang Digunakan
-
-| Layer       | Teknologi                          |
-|-------------|------------------------------------|
-| **Backend** | C# + ASP.NET MVC                   |
-| **Frontend**| HTML5, CSS3, JavaScript            |
-| **UI**      | Bootstrap 4                        |
-| **Library** | jQuery, Owl Carousel, Isotope      |
-| **IDE**     | Visual Studio 2015 - 2026          |
+<p align="center">
+  <em>Modern UI dengan tampilan responsive dan navigasi yang smooth</em>
+</p>
 
 ---
 
-## 🚀 Cara Menjalankan di Lokal
+# ✨ Fitur Unggulan
 
-Ikuti langkah berikut:
+- ✅ Hero Section dengan slider promosi
+- ✅ Menu interaktif dengan filter kategori
+- ✅ Booking Table Form
+- ✅ Fully Responsive Design
+- ✅ Clean MVC Architecture
+- ✅ Reusable Partial Views
+- ✅ Owl Carousel Integration
+- ✅ Isotope Filtering System
+- ✅ Bootstrap 4 + Custom Styling
+- ✅ Mudah dikembangkan dan dikustomisasi
 
-1. **Clone Repositori**
-   ```bash
-   git clone https://github.com/BrokeCoderZ/Feane-Restaurant-Template-ASP.NET-MVC.git
-   cd Feane-Restaurant-Template-ASP.NET-MVC
+---
 
-Buka Proyek
-Buka folder proyek menggunakan Visual Studio → pilih file .sln
-Restore NuGet Packages
-Klik kanan pada Solution → Restore NuGet Packages
-Jalankan Aplikasi
-Tekan F5 atau klik tombol IIS Express
+# 🛠️ Teknologi yang Digunakan
 
-Proyek akan berjalan di https://localhost:xxxx
+| Layer | Teknologi |
+|---|---|
+| **Backend** | ASP.NET MVC + C# |
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **UI Framework** | Bootstrap 4 |
+| **Library** | jQuery, Owl Carousel, Isotope |
+| **IDE Support** | Visual Studio 2015 - 2026 |
 
-📂 Struktur Direktori
-BashFeane-Restaurant-Template-ASP.NET-MVC/
-├── Controllers/          # Logika aplikasi
-├── Models/               # Class model data
+---
+
+# 🚀 Cara Menjalankan Project
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/BrokeCoderZ/Feane-Restaurant-Template-ASP.NET-MVC.git
+cd Feane-Restaurant-Template-ASP.NET-MVC
+```
+
+## 2️⃣ Buka Project
+
+- Buka Visual Studio
+- Pilih file `.sln`
+
+## 3️⃣ Restore NuGet Packages
+
+- Klik kanan pada **Solution**
+- Pilih **Restore NuGet Packages**
+
+## 4️⃣ Jalankan Aplikasi
+
+Tekan tombol:
+
+```bash
+F5
+```
+
+atau klik:
+
+```bash
+IIS Express
+```
+
+Project akan berjalan di:
+
+```bash
+https://localhost:xxxx
+```
+
+---
+
+# 📂 Struktur Direktori
+
+```bash
+Feane-Restaurant-Template-ASP.NET-MVC/
+│
+├── Controllers/          # Logic Controller MVC
+├── Models/               # Model Data
 ├── Views/
 │   ├── Home/             # Halaman utama
-│   └── Shared/           # _Layout.cshtml, Header, Footer (Partial)
-├── Content/              # CSS & Gambar
-├── Scripts/              # JavaScript files
-├── App_Data/             # (Opsional)
-└── Web.config
-
-📜 Lisensi & Atribusi
-
-Desain Template Asli: ThemeWagon
-Template ini di adaptasi ke ASP.NET oleh PoetralesanA
-Silakan gunakan dan modifikasi sesuka hati. Jangan lupa kasih ⭐ jika bermanfaat!
-
-
-
-  Made with ❤️ for Aspiring .NET Developers
-
+│   └── Shared/           # Layout & Partial Views
+│
+├── Content/              # CSS, Images, Assets
+├── Scripts/              # JavaScript Files
+├── App_Data/             # Database (Opsional)
+├── Web.config
+└── README.md
 ```
+
+---
+
+# 🎯 Keunggulan Template
+
+✔️ Struktur project clean dan mudah dipahami  
+✔️ Cocok untuk pemula ASP.NET MVC  
+✔️ Responsive di semua device  
+✔️ Mudah dikembangkan menjadi aplikasi production  
+✔️ UI modern dan professional  
+
+---
+
+# 📜 Lisensi & Atribusi
+
+- Original HTML Template by **ThemeWagon**
+- ASP.NET MVC Conversion by **PoetralesanA**
+
+Silakan gunakan, modifikasi, dan kembangkan project ini secara bebas.
+
+Jika project ini membantu, jangan lupa berikan ⭐ pada repository ini.
+
+---
+
+<h3 align="center">
+  Made with ❤️ for ASP.NET MVC Developers
+</h3>
